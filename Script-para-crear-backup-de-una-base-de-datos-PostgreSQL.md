@@ -2,4 +2,4 @@ Este script utiliza el comando **pg_dump** para crear un archivo de backup de la
 
 También incluye una línea que elimina automáticamente los backups antiguos (más de 7 días) para evitar que el directorio de backups se llene con archivos innecesarios. Si deseas mantener backups más antiguos, puedes cambiar el número 7 en la línea find a un número mayor.
 
-[scripts-administracion](https://github.com/rrcyber/scripts-administracion)/[base_de_datos](https://github.com/rrcyber/scripts-administracion/tree/main/base_de_datos)/backup_postgresql.sh
+[[scripts-administracion](https://github.com/rrcyber/scripts-administracion)/[base_de_datos](https://github.com/rrcyber/scripts-administracion/tree/main/base_de_datos)/backup_postgresql.sh](https://github.com/rrcyber/scripts-administracion/blob/main/base_de_datos/backup_postgresql.sh)
